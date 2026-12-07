@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teaching| William Bentley</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>William Bentley</h1>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="research.html">Research</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+
+    <h1>Research</h1>
+
+    <section>
+    <h2>Pronouns and Direct Address in <em>Les Chants de Maldoror</em></h2>
+    <p>This project is lingustic analysis of the 1869 text <em>Les Chants de Maldoror</em> by Issiore Ducasse, better known as the Comte de Lautréamont. In particular, it examines how the text establishes and develops a relationship between its narator and its reader.</p>
+    
+     <p> <strong>Research Questions:</strong></p>
+     <ol>
+        <li>How do the frequencies and distributions of first-person, second-person, and third-person pronoun forms vary across the six chants?</li>
+        <li>How does the distribution of second-person forms associated with direct address change throughout the work?</li></li>
+     </ol> 
+ </section>
+
+ <section>
+    <h2>Dataset</h2>
+
+    <p> The dataset consists of the French text of <em>Les Chants de Maldoror</em>, from <a href="https://www.gutenberg.org/files/12005/12005-h/12005-h.htm">Project Gutenberg</a>.</p>
+
+    <p>The text was divided into six chants and processed intot a dataset which contained 80,776 individual word tokens. Each row represents a word, with one column recording the word itself and another identifying the chant in which it appears.</p>
+ </section>
+
+ <section>
+    <h2>Methods</h2>
+    <p>For the analysis I used Python and pandas to examine the distribution of pronoun forms throughout the six chants. I created categories for irst-person, second-person, and third-person forms, and then calculated their frequencies per 1,000 words to account for differences in the lengths of the chants.</p>
+
+    <p>In a second analysis, I decided to examine a narrower group of forms specifically associated with direct address. This group included the second-person pronouns and progressive forms <em>tu, te, toi, vous, ton, ta, tes, votre</em>, and <em>vos</em>. I compared both their total counts and their rates per 1,000 words.</p>
+ </section>
+
+ <section>
+    <h2>Preliminary Results</h2>
+
+    <p>The following table presents selected findings from the direct-address analysis that I completed in Component 3.</p>
+
+    <table>
+        <tr>
+            <th>Measure</th>
+            <th>Chant</th>
+            <th>Result</th>
+        </tr>
+
+        <tr>
+            <td>Highest number of direct-address forms</td>
+            <td>II</td>
+            <td>446</td>
+        </tr>
+
+        <tr>
+            <td>Lowest number of direct-address forms</td>
+            <td>III and IV</td>
+            <td>113 each</td>
+        </tr>
+
+        <tr>
+            <td>Highest rate of direct-address</td>
+            <td>I</td>
+            <td>31.37 per 1,000 words</td>
+        </tr>
+
+        <tr>
+            <td>Lowest rate of direct-address</td>
+            <td>IV</td>
+            <td>9.56 per 1,000 words</td>
+        </tr>
+    </table>
+
+    <p>These results show that the total number of direct-address forms does not necessarily correlate with their frequency as it relates to the length of a chant. While Chant II has the highest total count, Chant I has the highest rate per 1,000 words. This suggests that direct address is concentrated in Chant I, despite the fact that Chant II contains more overall instances. Chant IV has the lowest rate, which suggests a comparativley lower frequency od these forms in that section.</p>
+ </section>
+
+ <section>
+    <h2>Grammatical Person</h2>
+
+    <p>My first analysis also examine dthe distirbution of first-person, second-person, and third-person forms. First-person forms were most prevalent in Chants I and IV, while third-person forms were more prevalent across the other four chants. Second-person forms were npt the most prevalent category in any of the six chants.</p>
+
+    <img 
+        src="images/pronoun_rates.png"
+        alt="Bar chart comparing first-person, second-person, and third-person rates across the six chants"
+        class="research-chart">
+    
+    <p class="caption"> 
+        Figure 1. Distribution of grammatical-person forms per 1,000 words across the six chants.
+    </p>
+ </section>
+
+ <section>
+    <h2>Limitations and Further Analysis</h2>
+
+    <p>These preliminary reuslts identify patterns in the distribution of forms, but they cannot estbalish that every second-person expression is directed toward the reader. The original tokenization also separates some apostrophe contactions from their verbs, which creates a limitation when identifying pronoun forms.</p>
+    <p>In the next stage of the project, I intend to analyze the context in the surrounding sentences in the original text closely. I will be able to distinguish direct adress to the reader from other uses of second-person grammatical forms.</p>
+ </section>
+
+ <section>
+    <h2>Project Summary</h2>
+    <p>
+        <a href="files/project4_summary.pdf">Read the preliminary project summary (PDF)</a>
+    </p>
+ </section>
+</main>
+<footer>
+    <p>&copy; 2026 William Bentley</p>
+</footer>
+</body>
+</html>
